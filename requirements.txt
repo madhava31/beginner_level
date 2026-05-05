@@ -1,0 +1,11 @@
+# Passage Analyzer - Requirements
+# 
+# This project uses ONLY Python standard library.
+# No external packages needed.
+#
+# Python Version: 3.8+
+# Tested with: Python 3.13.4
+
+# Standard Library Modules Used:
+# - pathlib (file handling)
+# - argparse (command-line arguments)
